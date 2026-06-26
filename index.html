@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odin Library</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1 class="main-title">Odin Library</h1>
+      <div class="btn-container">
+        <button class="btn-add">Add new book</button>
+      </div>
+
+      <dialog class="dialog-form">
+        <div class="close">X</div>
+        <form class="add-book-form" action="">
+          <label for="title">Title:</label>
+          <input
+            type="text"
+            id="form-title"
+            placeholder="Ex: Hobbit"
+            required
+          />
+          <label for="author">Author:</label>
+          <input
+            type="text"
+            id="form-author"
+            placeholder="Ex: Tolkien"
+            required
+          />
+          <label for="pages">Number of Pages:</label>
+          <input type="number" id="form-pages" placeholder="Ex: 310" required />
+          <label for="yearPublished">Published Year</label>
+          <input
+            type="number"
+            id="form-published-year"
+            placeholder="Ex: 1937"
+            required
+          />
+          <div class="form-checkbox-group">
+            <input type="checkbox" id="form-read" />
+            <label for="form-read">I have read this book</label>
+          </div>
+          <button type="submit">Add Book</button>
+        </form>
+      </dialog>
+      <div id="grid-library"></div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
